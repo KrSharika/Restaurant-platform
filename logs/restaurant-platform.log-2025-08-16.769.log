@@ -1,0 +1,6 @@
+2025-08-16T19:14:18.649+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] com.example.restaurant.DataInitializer   : ℹ️ Users already exist. Skipping sample insert.
+2025-08-16T19:14:18.652+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-08-16T19:14:31.272+05:30  INFO 20356 --- [restaurant-platform] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-08-16T19:14:31.278+05:30  INFO 20356 --- [restaurant-platform] [Thread-78] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-16T19:14:31.300+05:30  INFO 20356 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-16T19:14:31.308+05:30  INFO 20356 --- [restaurant-platform] [Thread-78] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'

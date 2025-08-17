@@ -1,0 +1,5 @@
+2025-08-16T18:20:52.787+05:30  INFO 23096 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Starting RestaurantPlatformApplication using Java 21.0.7 with PID 23096 (D:\Eclipse\eclipse\workspace\restaurant-platform\target\classes started by HP in D:\Eclipse\eclipse\workspace\restaurant-platform)
+2025-08-16T18:20:52.788+05:30  INFO 23096 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-16T18:20:53.260+05:30  INFO 23096 --- [restaurant-platform] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-16T18:20:53.299+05:30  INFO 23096 --- [restaurant-platform] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 35 ms. Found 6 JPA repository interfaces.
+2025-08-16T18:20:53.536+05:30  INFO 23096 --- [restaurant-platform] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)

@@ -1,0 +1,6 @@
+2025-08-16T18:06:06.124+05:30  INFO 18948 --- [restaurant-platform] [Thread-19] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-16T18:06:06.146+05:30  INFO 18948 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-16T18:06:06.156+05:30  INFO 18948 --- [restaurant-platform] [Thread-19] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-16T18:06:06.158+05:30  INFO 18948 --- [restaurant-platform] [Thread-19] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2025-08-16T18:06:06.173+05:30  INFO 18948 --- [restaurant-platform] [Thread-19] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2025-08-16T18:06:06.281+05:30  INFO 18948 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Starting RestaurantPlatformApplication using Java 21.0.7 with PID 18948 (D:\Eclipse\eclipse\workspace\restaurant-platform\target\classes started by HP in D:\Eclipse\eclipse\workspace\restaurant-platform)

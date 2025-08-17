@@ -1,0 +1,6 @@
+2025-08-16T19:34:12.717+05:30  INFO 21920 --- [restaurant-platform] [http-nio-8080-exec-2] c.e.r.controller.FeedbackController      : Fetching all feedback entries
+2025-08-16T19:34:12.721+05:30  INFO 21920 --- [restaurant-platform] [http-nio-8080-exec-2] c.e.restaurant.service.FeedbackService   : Fetching all feedback entries
+2025-08-16T19:35:38.396+05:30  INFO 21920 --- [restaurant-platform] [RMI TCP Connection(7)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-08-16T19:35:38.401+05:30  INFO 21920 --- [restaurant-platform] [RMI TCP Connection(7)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-16T19:35:38.410+05:30  INFO 21920 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-16T19:35:38.421+05:30  INFO 21920 --- [restaurant-platform] [RMI TCP Connection(7)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'

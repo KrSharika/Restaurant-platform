@@ -1,0 +1,5 @@
+2025-08-16T19:33:40.231+05:30  INFO 19272 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-16T19:33:40.275+05:30  INFO 19272 --- [restaurant-platform] [RMI TCP Connection(19)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-16T19:33:40.303+05:30  INFO 19272 --- [restaurant-platform] [RMI TCP Connection(19)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-16T19:33:40.324+05:30  INFO 19272 --- [restaurant-platform] [RMI TCP Connection(19)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-16T19:33:53.407+05:30  INFO 21920 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Starting RestaurantPlatformApplication using Java 21.0.7 with PID 21920 (D:\Eclipse\eclipse\workspace\restaurant-platform\target\classes started by HP in D:\Eclipse\eclipse\workspace\restaurant-platform)

@@ -1,0 +1,6 @@
+2025-08-16T14:21:42.781+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-16T14:21:42.782+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-16T14:21:42.802+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] o.a.c.c.C.[Tomcat-9].[localhost].[/]     : Initializing Spring embedded WebApplicationContext
+2025-08-16T14:21:42.802+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 525 ms
+2025-08-16T14:21:42.865+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-16T14:21:42.868+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled

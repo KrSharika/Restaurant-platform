@@ -1,0 +1,6 @@
+2025-08-16T14:10:10.721+05:30  INFO 19892 --- [restaurant-platform] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 3 class path changes (1 addition, 0 deletions, 2 modifications)
+2025-08-16T14:10:10.729+05:30  INFO 19892 --- [restaurant-platform] [Thread-11] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-16T14:10:10.746+05:30  INFO 19892 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-16T14:10:10.754+05:30  INFO 19892 --- [restaurant-platform] [Thread-11] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-16T14:10:10.756+05:30  INFO 19892 --- [restaurant-platform] [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2025-08-16T14:10:10.764+05:30  INFO 19892 --- [restaurant-platform] [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.

@@ -1,0 +1,6 @@
+2025-08-16T18:32:57.800+05:30  INFO 2832 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Started RestaurantPlatformApplication in 1.809 seconds (process running for 229.332)
+2025-08-16T18:32:57.824+05:30  INFO 2832 --- [restaurant-platform] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-08-16T18:34:36.087+05:30  INFO 2832 --- [restaurant-platform] [RMI TCP Connection(9)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-08-16T18:34:36.093+05:30  INFO 2832 --- [restaurant-platform] [RMI TCP Connection(9)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-16T18:34:36.114+05:30  INFO 2832 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-16T18:34:36.123+05:30  INFO 2832 --- [restaurant-platform] [RMI TCP Connection(9)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'

@@ -1,0 +1,6 @@
+2025-08-16T13:23:37.882+05:30  INFO 14000 --- [restaurant-platform] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-16T13:23:37.924+05:30  INFO 14000 --- [restaurant-platform] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 34 ms. Found 5 JPA repository interfaces.
+2025-08-16T13:23:38.097+05:30  INFO 14000 --- [restaurant-platform] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-16T13:23:38.098+05:30  INFO 14000 --- [restaurant-platform] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-16T13:23:38.099+05:30  INFO 14000 --- [restaurant-platform] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-16T13:23:38.128+05:30  INFO 14000 --- [restaurant-platform] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext

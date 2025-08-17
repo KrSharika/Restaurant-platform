@@ -1,0 +1,6 @@
+2025-08-16T17:26:40.812+05:30  INFO 19924 --- [restaurant-platform] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-16T17:26:40.844+05:30  INFO 19924 --- [restaurant-platform] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-16T17:26:41.050+05:30  INFO 19924 --- [restaurant-platform] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-16T17:26:41.090+05:30  INFO 19924 --- [restaurant-platform] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-16T17:26:41.735+05:30  INFO 19924 --- [restaurant-platform] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@626734f4
+2025-08-16T17:26:41.742+05:30  INFO 19924 --- [restaurant-platform] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.

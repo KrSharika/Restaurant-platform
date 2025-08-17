@@ -1,0 +1,7 @@
+2025-08-16T19:19:27.803+05:30  INFO 19272 --- [restaurant-platform] [http-nio-8080-exec-5] c.e.r.controller.PaymentController       : Fetching all payment transactions
+2025-08-16T19:19:27.808+05:30  INFO 19272 --- [restaurant-platform] [http-nio-8080-exec-5] c.e.r.service.PaymentTransactionService  : Fetching all payment transactions
+2025-08-16T19:19:27.829+05:30  INFO 19272 --- [restaurant-platform] [http-nio-8080-exec-5] c.e.r.controller.PaymentController       : Fetched 1 payment transactions
+2025-08-16T19:19:39.690+05:30  INFO 19272 --- [restaurant-platform] [http-nio-8080-exec-6] c.e.r.controller.FeedbackController      : Fetching all feedback entries
+2025-08-16T19:19:39.691+05:30  INFO 19272 --- [restaurant-platform] [http-nio-8080-exec-6] c.e.restaurant.service.FeedbackService   : Fetching all feedback entries
+2025-08-16T19:33:40.164+05:30  INFO 19272 --- [restaurant-platform] [RMI TCP Connection(19)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-08-16T19:33:40.202+05:30  INFO 19272 --- [restaurant-platform] [RMI TCP Connection(19)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete

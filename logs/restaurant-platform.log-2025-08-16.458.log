@@ -1,0 +1,5 @@
+2025-08-16T17:26:02.969+05:30  INFO 22332 --- [restaurant-platform] [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2025-08-16T17:26:03.118+05:30  INFO 22332 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Starting RestaurantPlatformApplication using Java 21.0.7 with PID 22332 (D:\Eclipse\eclipse\workspace\restaurant-platform\target\classes started by HP in D:\Eclipse\eclipse\workspace\restaurant-platform)
+2025-08-16T17:26:03.119+05:30  INFO 22332 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-16T17:26:03.634+05:30  INFO 22332 --- [restaurant-platform] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-16T17:26:03.650+05:30  INFO 22332 --- [restaurant-platform] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 6 JPA repository interfaces.

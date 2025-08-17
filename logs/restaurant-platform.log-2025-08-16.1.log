@@ -1,0 +1,6 @@
+2025-08-16T11:29:49.265+05:30  INFO 10696 --- [restaurant-platform] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 98 ms. Found 5 JPA repository interfaces.
+2025-08-16T11:29:50.010+05:30  INFO 10696 --- [restaurant-platform] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-16T11:29:50.034+05:30  INFO 10696 --- [restaurant-platform] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-16T11:29:50.035+05:30  INFO 10696 --- [restaurant-platform] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-16T11:29:50.103+05:30  INFO 10696 --- [restaurant-platform] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-16T11:29:50.105+05:30  INFO 10696 --- [restaurant-platform] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2430 ms

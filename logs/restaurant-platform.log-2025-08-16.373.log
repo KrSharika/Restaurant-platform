@@ -1,0 +1,6 @@
+2025-08-16T16:52:16.117+05:30  INFO 11836 --- [restaurant-platform] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-16T16:52:16.143+05:30  INFO 11836 --- [restaurant-platform] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-16T16:52:16.154+05:30  INFO 11836 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Started RestaurantPlatformApplication in 1.387 seconds (process running for 1709.936)
+2025-08-16T16:52:16.181+05:30  INFO 11836 --- [restaurant-platform] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-08-16T16:52:45.855+05:30  INFO 11836 --- [restaurant-platform] [RMI TCP Connection(34)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-08-16T16:52:45.859+05:30  INFO 11836 --- [restaurant-platform] [RMI TCP Connection(34)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete

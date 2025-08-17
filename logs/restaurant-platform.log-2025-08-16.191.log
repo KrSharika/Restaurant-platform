@@ -1,0 +1,35 @@
+2025-08-16T13:43:07.130+05:30  INFO 19892 --- [restaurant-platform] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-16T13:43:07.137+05:30  INFO 19892 --- [restaurant-platform] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-16T13:43:07.140+05:30  INFO 19892 --- [restaurant-platform] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-08-16T13:44:01.978+05:30  INFO 16040 --- [restaurant-platform] [main] c.e.r.RestaurantPlatformApplicationTests : Starting RestaurantPlatformApplicationTests using Java 21.0.7 with PID 16040 (started by HP in D:\Eclipse\eclipse\workspace\restaurant-platform)
+2025-08-16T13:44:01.981+05:30  INFO 16040 --- [restaurant-platform] [main] c.e.r.RestaurantPlatformApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2025-08-16T13:44:03.308+05:30  INFO 16040 --- [restaurant-platform] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-16T13:44:03.401+05:30  INFO 16040 --- [restaurant-platform] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 75 ms. Found 6 JPA repository interfaces.
+2025-08-16T13:44:04.190+05:30  INFO 16040 --- [restaurant-platform] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-16T13:44:04.275+05:30  INFO 16040 --- [restaurant-platform] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-16T13:44:04.331+05:30  INFO 16040 --- [restaurant-platform] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-16T13:44:04.772+05:30  INFO 16040 --- [restaurant-platform] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-16T13:44:04.817+05:30  INFO 16040 --- [restaurant-platform] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-16T13:44:05.346+05:30  INFO 16040 --- [restaurant-platform] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7337bd2e
+2025-08-16T13:44:05.355+05:30  INFO 16040 --- [restaurant-platform] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-16T13:44:05.420+05:30  WARN 16040 --- [restaurant-platform] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-16T13:44:05.423+05:30  WARN 16040 --- [restaurant-platform] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-08-16T13:44:05.447+05:30  INFO 16040 --- [restaurant-platform] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-16T13:44:06.499+05:30  INFO 16040 --- [restaurant-platform] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-16T13:44:06.604+05:30  INFO 16040 --- [restaurant-platform] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-16T13:44:07.260+05:30  WARN 16040 --- [restaurant-platform] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-16T13:44:08.533+05:30  INFO 16040 --- [restaurant-platform] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-08-16T13:44:08.684+05:30  INFO 16040 --- [restaurant-platform] [main] c.e.r.RestaurantPlatformApplicationTests : Started RestaurantPlatformApplicationTests in 7.127 seconds (process running for 8.789)
+2025-08-16T13:44:10.731+05:30  INFO 16040 --- [restaurant-platform] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-16T13:44:10.742+05:30  INFO 16040 --- [restaurant-platform] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-16T13:44:10.759+05:30  INFO 16040 --- [restaurant-platform] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-16T13:58:24.534+05:30  WARN 19892 --- [restaurant-platform] [HikariPool-2:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Thread starvation or clock leap detected (housekeeper delta=3m44s633ms881µs300ns).
+2025-08-16T14:03:23.793+05:30  INFO 19892 --- [restaurant-platform] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-08-16T14:03:23.800+05:30  INFO 19892 --- [restaurant-platform] [Thread-7] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete

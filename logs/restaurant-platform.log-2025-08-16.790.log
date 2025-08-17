@@ -1,0 +1,5 @@
+2025-08-16T19:18:19.833+05:30  INFO 20356 --- [restaurant-platform] [RMI TCP Connection(49)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-23 - Shutdown completed.
+2025-08-16T19:18:31.732+05:30  INFO 19272 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Starting RestaurantPlatformApplication using Java 21.0.7 with PID 19272 (D:\Eclipse\eclipse\workspace\restaurant-platform\target\classes started by HP in D:\Eclipse\eclipse\workspace\restaurant-platform)
+2025-08-16T19:18:31.735+05:30  INFO 19272 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-16T19:18:31.788+05:30  INFO 19272 --- [restaurant-platform] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-16T19:18:31.788+05:30  INFO 19272 --- [restaurant-platform] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'

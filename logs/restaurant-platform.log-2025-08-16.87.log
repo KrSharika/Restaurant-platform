@@ -1,0 +1,6 @@
+2025-08-16T13:00:12.729+05:30  INFO 14000 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-16T13:00:12.736+05:30  INFO 14000 --- [restaurant-platform] [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-16T13:00:12.737+05:30  INFO 14000 --- [restaurant-platform] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2025-08-16T13:00:12.743+05:30  INFO 14000 --- [restaurant-platform] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2025-08-16T13:00:12.823+05:30  INFO 14000 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Starting RestaurantPlatformApplication using Java 21.0.7 with PID 14000 (D:\Eclipse\eclipse\workspace\restaurant-platform\target\classes started by HP in D:\Eclipse\eclipse\workspace\restaurant-platform)
+2025-08-16T13:00:12.825+05:30  INFO 14000 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : No active profile set, falling back to 1 default profile: "default"

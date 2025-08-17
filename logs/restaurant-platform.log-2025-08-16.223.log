@@ -1,0 +1,6 @@
+2025-08-16T14:16:25.892+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-16T14:16:25.894+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Starting...
+2025-08-16T14:16:25.910+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-8 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2226c2d6
+2025-08-16T14:16:25.910+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Start completed.
+2025-08-16T14:16:25.912+05:30  WARN 19892 --- [restaurant-platform] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-16T14:16:25.912+05:30  WARN 19892 --- [restaurant-platform] [restartedMain] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead

@@ -1,0 +1,6 @@
+2025-08-16T13:35:13.850+05:30  INFO 13776 --- [restaurant-platform] [RMI TCP Connection(15)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-08-16T13:35:13.853+05:30  INFO 13776 --- [restaurant-platform] [RMI TCP Connection(15)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-16T13:35:13.859+05:30  INFO 13776 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-16T13:35:13.865+05:30  INFO 13776 --- [restaurant-platform] [RMI TCP Connection(15)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-16T13:35:13.865+05:30  INFO 13776 --- [restaurant-platform] [RMI TCP Connection(15)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown initiated...
+2025-08-16T13:35:13.872+05:30  INFO 13776 --- [restaurant-platform] [RMI TCP Connection(15)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown completed.

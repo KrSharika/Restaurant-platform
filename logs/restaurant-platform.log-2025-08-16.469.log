@@ -1,0 +1,9 @@
+2025-08-16T17:26:43.065+05:30  INFO 19924 --- [restaurant-platform] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-16T17:26:43.930+05:30  WARN 19924 --- [restaurant-platform] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-16T17:26:44.013+05:30  WARN 19924 --- [restaurant-platform] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: c5e11b93-361f-45db-91b8-1a47a417e47d
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-08-16T17:26:44.030+05:30  INFO 19924 --- [restaurant-platform] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager

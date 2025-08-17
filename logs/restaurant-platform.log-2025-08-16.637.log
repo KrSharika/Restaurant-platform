@@ -1,0 +1,5 @@
+2025-08-16T18:47:34.385+05:30  WARN 20356 --- [restaurant-platform] [http-nio-8080-exec-7] o.s.web.servlet.PageNotFound             : Request method 'POST' is not supported
+2025-08-16T18:47:34.389+05:30  WARN 20356 --- [restaurant-platform] [http-nio-8080-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+2025-08-16T18:47:41.490+05:30  WARN 20356 --- [restaurant-platform] [http-nio-8080-exec-9] o.s.web.servlet.PageNotFound             : Request method 'POST' is not supported
+2025-08-16T18:47:41.493+05:30  WARN 20356 --- [restaurant-platform] [http-nio-8080-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+2025-08-16T18:55:58.232+05:30  INFO 20356 --- [restaurant-platform] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)

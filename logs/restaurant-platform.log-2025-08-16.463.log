@@ -1,0 +1,6 @@
+2025-08-16T17:26:04.375+05:30  INFO 22332 --- [restaurant-platform] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-08-16T17:26:04.391+05:30  INFO 22332 --- [restaurant-platform] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-16T17:26:04.413+05:30  INFO 22332 --- [restaurant-platform] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-16T17:26:04.419+05:30  INFO 22332 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Started RestaurantPlatformApplication in 1.351 seconds (process running for 473.253)
+2025-08-16T17:26:04.433+05:30  INFO 22332 --- [restaurant-platform] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-08-16T17:26:27.719+05:30  INFO 22332 --- [restaurant-platform] [RMI TCP Connection(14)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.

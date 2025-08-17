@@ -1,0 +1,22 @@
+2025-08-16T17:14:02.923+05:30  INFO 21748 --- [restaurant-platform] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-16T17:14:02.929+05:30  INFO 21748 --- [restaurant-platform] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-16T17:14:02.940+05:30  INFO 21748 --- [restaurant-platform] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-16T17:14:02.946+05:30  INFO 21748 --- [restaurant-platform] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-08-16T17:14:02.965+05:30  INFO 21748 --- [restaurant-platform] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-08-16T17:14:02.994+05:30 ERROR 21748 --- [restaurant-platform] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 2 of method initData in com.example.restaurant.DataInitializer required a bean of type 'org.springframework.security.crypto.password.PasswordEncoder' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.security.crypto.password.PasswordEncoder' in your configuration.
+

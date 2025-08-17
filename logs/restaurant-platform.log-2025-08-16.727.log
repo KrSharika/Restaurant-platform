@@ -1,0 +1,5 @@
+2025-08-16T19:05:20.060+05:30  WARN 20356 --- [restaurant-platform] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-16T19:05:20.305+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/restaurant_db'
+2025-08-16T19:05:20.330+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-08-16T19:05:20.371+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-16T19:05:20.422+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'

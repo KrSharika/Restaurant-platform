@@ -1,0 +1,25 @@
+2025-08-16T13:24:40.526+05:30  INFO 14000 --- [restaurant-platform] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-16T13:24:40.531+05:30  INFO 14000 --- [restaurant-platform] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown initiated...
+2025-08-16T13:24:40.537+05:30  INFO 14000 --- [restaurant-platform] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown completed.
+2025-08-16T13:24:40.539+05:30  INFO 14000 --- [restaurant-platform] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-08-16T13:24:40.554+05:30  INFO 14000 --- [restaurant-platform] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-08-16T13:24:40.601+05:30 ERROR 14000 --- [restaurant-platform] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field cartItemService in com.example.restaurant.controller.CartItemController required a bean of type 'com.example.restaurant.service.CartItemService' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.example.restaurant.service.CartItemService' in your configuration.
+

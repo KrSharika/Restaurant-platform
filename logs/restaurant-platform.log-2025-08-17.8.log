@@ -1,0 +1,7 @@
+2025-08-17T09:14:12.756+05:30  INFO 11020 --- [restaurant-platform] [http-nio-8080-exec-5] c.e.r.controller.MenuItemController      : Fetching all menu items
+2025-08-17T09:14:12.762+05:30  INFO 11020 --- [restaurant-platform] [http-nio-8080-exec-5] c.e.restaurant.service.MenuItemService   : Fetching all menu items
+2025-08-17T09:14:21.275+05:30  WARN 11020 --- [restaurant-platform] [http-nio-8080-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource orders.]
+2025-08-17T09:14:49.016+05:30  INFO 11020 --- [restaurant-platform] [http-nio-8080-exec-7] c.e.r.controller.OrderController         : Fetching all orders
+2025-08-17T09:14:49.017+05:30  INFO 11020 --- [restaurant-platform] [http-nio-8080-exec-7] c.e.restaurant.service.OrderService      : Fetching all orders
+2025-08-17T09:14:49.034+05:30  INFO 11020 --- [restaurant-platform] [http-nio-8080-exec-7] c.e.r.controller.OrderController         : Fetched 3 orders
+2025-08-17T09:14:58.697+05:30  INFO 11020 --- [restaurant-platform] [http-nio-8080-exec-8] c.e.r.controller.UserController          : Fetching all users

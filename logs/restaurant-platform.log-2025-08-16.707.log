@@ -1,0 +1,6 @@
+2025-08-16T19:02:25.513+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Started RestaurantPlatformApplication in 1.328 seconds (process running for 1659.466)
+2025-08-16T19:02:25.521+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] com.example.restaurant.DataInitializer   : ℹ️ Menu already contains data. Skipping sample insert.
+2025-08-16T19:02:25.528+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] com.example.restaurant.DataInitializer   : ℹ️ Users already exist. Skipping sample insert.
+2025-08-16T19:02:25.528+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-08-16T19:03:58.992+05:30  INFO 20356 --- [restaurant-platform] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-08-16T19:03:58.998+05:30  INFO 20356 --- [restaurant-platform] [Thread-43] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete

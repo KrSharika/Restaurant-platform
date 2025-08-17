@@ -1,0 +1,6 @@
+2025-08-16T13:34:21.033+05:30  INFO 13776 --- [restaurant-platform] [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/restaurant_db'
+2025-08-16T13:34:21.055+05:30  INFO 13776 --- [restaurant-platform] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-08-16T13:34:21.095+05:30  INFO 13776 --- [restaurant-platform] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-16T13:34:21.157+05:30  INFO 13776 --- [restaurant-platform] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-16T13:34:21.166+05:30  INFO 13776 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Started RestaurantPlatformApplication in 1.327 seconds (process running for 514.222)
+2025-08-16T13:34:21.185+05:30  INFO 13776 --- [restaurant-platform] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged

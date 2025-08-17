@@ -1,0 +1,6 @@
+2025-08-16T13:00:32.175+05:30  INFO 14000 --- [restaurant-platform] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-08-16T13:08:24.802+05:30  WARN 14000 --- [restaurant-platform] [http-nio-8080-exec-6] o.s.web.servlet.PageNotFound             : Request method 'PUT' is not supported
+2025-08-16T13:08:24.832+05:30  WARN 14000 --- [restaurant-platform] [http-nio-8080-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'PUT' is not supported]
+2025-08-16T13:21:46.609+05:30  INFO 14000 --- [restaurant-platform] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+2025-08-16T13:21:46.624+05:30  INFO 14000 --- [restaurant-platform] [Thread-11] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-16T13:21:46.632+05:30  INFO 14000 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete

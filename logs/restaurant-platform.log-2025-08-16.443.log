@@ -1,0 +1,5 @@
+2025-08-16T17:18:21.327+05:30  INFO 22332 --- [restaurant-platform] [RMI TCP Connection(4)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-16T17:18:21.330+05:30  INFO 22332 --- [restaurant-platform] [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-16T17:18:21.332+05:30  INFO 22332 --- [restaurant-platform] [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-08-16T17:20:24.979+05:30  WARN 22332 --- [restaurant-platform] [http-nio-8080-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource login.]
+2025-08-16T17:20:31.210+05:30  WARN 22332 --- [restaurant-platform] [http-nio-8080-exec-8] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource login.]

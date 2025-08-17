@@ -1,0 +1,9 @@
+2025-08-16T17:26:04.174+05:30  WARN 22332 --- [restaurant-platform] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-16T17:26:04.188+05:30  WARN 22332 --- [restaurant-platform] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: e59f69a2-cc8e-45b8-8994-9c00c4563d3a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-08-16T17:26:04.189+05:30  INFO 22332 --- [restaurant-platform] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-08-16T17:26:04.366+05:30  INFO 22332 --- [restaurant-platform] [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/restaurant_db'

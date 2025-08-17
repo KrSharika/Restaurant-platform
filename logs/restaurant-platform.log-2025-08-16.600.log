@@ -1,0 +1,6 @@
+2025-08-16T18:23:56.136+05:30  INFO 23096 --- [restaurant-platform] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-16T18:23:56.142+05:30  INFO 23096 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Started RestaurantPlatformApplication in 1.296 seconds (process running for 401.928)
+2025-08-16T18:23:56.160+05:30  INFO 23096 --- [restaurant-platform] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-08-16T18:26:36.778+05:30  INFO 23096 --- [restaurant-platform] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 0 deletions, 2 modifications)
+2025-08-16T18:26:36.785+05:30  INFO 23096 --- [restaurant-platform] [Thread-19] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-16T18:26:36.798+05:30  INFO 23096 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete

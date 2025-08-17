@@ -1,0 +1,9 @@
+2025-08-16T17:25:42.635+05:30  INFO 22332 --- [restaurant-platform] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-16T17:25:42.670+05:30  INFO 22332 --- [restaurant-platform] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-16T17:25:42.768+05:30  WARN 22332 --- [restaurant-platform] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-16T17:25:42.778+05:30  WARN 22332 --- [restaurant-platform] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 83b5f5e6-edc4-4d43-b64e-cb617f0c375b
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+

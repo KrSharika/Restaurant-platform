@@ -1,0 +1,6 @@
+2025-08-16T13:25:56.594+05:30  INFO 13776 --- [restaurant-platform] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-16T13:25:56.684+05:30  INFO 13776 --- [restaurant-platform] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-16T13:25:56.699+05:30  INFO 13776 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Started RestaurantPlatformApplication in 8.807 seconds (process running for 9.755)
+2025-08-16T13:25:57.687+05:30  INFO 13776 --- [restaurant-platform] [RMI TCP Connection(4)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-16T13:25:57.688+05:30  INFO 13776 --- [restaurant-platform] [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-16T13:25:57.689+05:30  INFO 13776 --- [restaurant-platform] [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms

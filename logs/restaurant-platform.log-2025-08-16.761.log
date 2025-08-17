@@ -1,0 +1,6 @@
+2025-08-16T19:14:04.651+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-08-16T19:14:04.678+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-16T19:14:04.703+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-16T19:14:04.718+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Started RestaurantPlatformApplication in 1.871 seconds (process running for 2358.67)
+2025-08-16T19:14:04.754+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] com.example.restaurant.DataInitializer   : ℹ️ Menu already contains data. Skipping sample insert.
+2025-08-16T19:14:04.764+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] com.example.restaurant.DataInitializer   : ℹ️ Users already exist. Skipping sample insert.

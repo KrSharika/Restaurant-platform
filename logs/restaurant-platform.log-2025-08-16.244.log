@@ -1,0 +1,24 @@
+2025-08-16T14:20:37.702+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Shutdown initiated...
+2025-08-16T14:20:37.740+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Shutdown completed.
+2025-08-16T14:20:37.741+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-08-16T14:20:37.747+05:30  INFO 19892 --- [restaurant-platform] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-08-16T14:20:37.760+05:30 ERROR 19892 --- [restaurant-platform] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field authenticationManager in com.example.restaurant.controller.AuthController required a bean of type 'org.springframework.security.authentication.AuthenticationManager' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.security.authentication.AuthenticationManager' in your configuration.
+

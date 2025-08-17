@@ -1,0 +1,4 @@
+2025-08-17T09:16:37.748+05:30  INFO 11020 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-17T09:16:37.771+05:30  INFO 11020 --- [restaurant-platform] [RMI TCP Connection(10)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-17T09:16:37.778+05:30  INFO 11020 --- [restaurant-platform] [RMI TCP Connection(10)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-17T09:16:37.794+05:30  INFO 11020 --- [restaurant-platform] [RMI TCP Connection(10)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

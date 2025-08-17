@@ -1,0 +1,6 @@
+2025-08-16T17:05:23.411+05:30  INFO 20016 --- [restaurant-platform] [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-16T17:05:23.418+05:30  INFO 20016 --- [restaurant-platform] [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2025-08-16T17:10:10.289+05:30  INFO 20016 --- [restaurant-platform] [RMI TCP Connection(11)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-08-16T17:10:10.298+05:30  INFO 20016 --- [restaurant-platform] [RMI TCP Connection(11)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-16T17:10:10.318+05:30  INFO 20016 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-16T17:10:10.339+05:30  INFO 20016 --- [restaurant-platform] [RMI TCP Connection(11)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'

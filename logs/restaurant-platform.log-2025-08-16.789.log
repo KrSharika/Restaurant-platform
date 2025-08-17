@@ -1,0 +1,6 @@
+2025-08-16T19:16:02.565+05:30  INFO 20356 --- [restaurant-platform] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-08-16T19:18:19.816+05:30  INFO 20356 --- [restaurant-platform] [RMI TCP Connection(49)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-08-16T19:18:19.817+05:30  INFO 20356 --- [restaurant-platform] [RMI TCP Connection(49)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-16T19:18:19.824+05:30  INFO 20356 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-16T19:18:19.828+05:30  INFO 20356 --- [restaurant-platform] [RMI TCP Connection(49)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-16T19:18:19.829+05:30  INFO 20356 --- [restaurant-platform] [RMI TCP Connection(49)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-23 - Shutdown initiated...

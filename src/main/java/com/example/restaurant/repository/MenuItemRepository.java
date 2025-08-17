@@ -1,0 +1,13 @@
+package com.example.restaurant.repository;
+
+import com.example.restaurant.entity.MenuItem;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+import java.util.List;
+
+@Repository
+public interface MenuItemRepository extends JpaRepository<MenuItem, Long> {
+    // Example: find menu items by restaurant
+    List<MenuItem> findByRestaurantId(Long restaurantId);
+}
+

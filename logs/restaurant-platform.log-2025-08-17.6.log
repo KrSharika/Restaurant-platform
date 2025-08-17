@@ -1,0 +1,6 @@
+2025-08-17T09:13:15.974+05:30  INFO 11020 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Started RestaurantPlatformApplication in 7.881 seconds (process running for 9.07)
+2025-08-17T09:13:16.389+05:30  INFO 11020 --- [restaurant-platform] [restartedMain] com.example.restaurant.DataInitializer   : ℹ️ Menu already contains data. Skipping sample insert.
+2025-08-17T09:13:16.400+05:30  INFO 11020 --- [restaurant-platform] [restartedMain] com.example.restaurant.DataInitializer   : ℹ️ Users already exist. Skipping sample insert.
+2025-08-17T09:13:17.456+05:30  INFO 11020 --- [restaurant-platform] [RMI TCP Connection(4)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-17T09:13:17.456+05:30  INFO 11020 --- [restaurant-platform] [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-17T09:13:17.458+05:30  INFO 11020 --- [restaurant-platform] [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms

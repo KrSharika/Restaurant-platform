@@ -1,0 +1,6 @@
+2025-08-16T16:20:20.741+05:30  INFO 14300 --- [restaurant-platform] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-16T16:20:20.779+05:30  INFO 14300 --- [restaurant-platform] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-16T16:20:20.786+05:30  INFO 14300 --- [restaurant-platform] [restartedMain] c.e.r.RestaurantPlatformApplication      : Started RestaurantPlatformApplication in 1.235 seconds (process running for 6623.882)
+2025-08-16T16:20:20.804+05:30  INFO 14300 --- [restaurant-platform] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-08-16T16:22:17.743+05:30  INFO 14300 --- [restaurant-platform] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-08-16T16:22:17.746+05:30  INFO 14300 --- [restaurant-platform] [Thread-23] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete

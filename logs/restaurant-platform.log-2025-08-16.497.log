@@ -1,0 +1,9 @@
+2025-08-16T18:05:06.991+05:30  WARN 18948 --- [restaurant-platform] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-16T18:05:07.145+05:30  WARN 18948 --- [restaurant-platform] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 057cd5ee-7991-4e87-a88b-e06713de56c7
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-08-16T18:05:07.146+05:30  INFO 18948 --- [restaurant-platform] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-08-16T18:05:07.163+05:30  INFO 18948 --- [restaurant-platform] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'

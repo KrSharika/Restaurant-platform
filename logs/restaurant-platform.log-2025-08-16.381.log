@@ -1,0 +1,6 @@
+2025-08-16T16:53:18.971+05:30  WARN 10840 --- [restaurant-platform] [http-nio-8080-exec-1] o.s.s.c.bcrypt.BCryptPasswordEncoder     : Encoded password does not look like BCrypt
+2025-08-16T16:55:42.792+05:30  INFO 10840 --- [restaurant-platform] [RMI TCP Connection(8)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-08-16T16:55:42.801+05:30  INFO 10840 --- [restaurant-platform] [RMI TCP Connection(8)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-16T16:55:42.814+05:30  INFO 10840 --- [restaurant-platform] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-16T16:55:42.832+05:30  INFO 10840 --- [restaurant-platform] [RMI TCP Connection(8)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-16T16:55:42.837+05:30  INFO 10840 --- [restaurant-platform] [RMI TCP Connection(8)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...

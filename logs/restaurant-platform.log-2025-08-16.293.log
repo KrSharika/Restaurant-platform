@@ -1,0 +1,5 @@
+2025-08-16T14:33:19.737+05:30  WARN 14300 --- [restaurant-platform] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=47s70ms789µs).
+2025-08-16T16:16:01.619+05:30  WARN 14300 --- [restaurant-platform] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=41m11s4ms737µs100ns).
+2025-08-16T16:16:58.172+05:30  WARN 14300 --- [restaurant-platform] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=56s553ms202µs).
+2025-08-16T16:19:11.780+05:30  INFO 14300 --- [restaurant-platform] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-08-16T16:19:11.799+05:30  INFO 14300 --- [restaurant-platform] [Thread-5] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
